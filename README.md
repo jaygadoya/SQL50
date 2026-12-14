@@ -34,4 +34,12 @@ This repository contains all the questions which I have solved on LeetCode.
 | [1683-invalid-tweets](https://github.com/jaygadoya/SQL50/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/jaygadoya/SQL50/tree/master/1757-recyclable-and-low-fat-products) |
 | [1934-confirmation-rate](https://github.com/jaygadoya/SQL50/tree/master/1934-confirmation-rate) |
+## Array
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/jaygadoya/SQL50/tree/master/0001-two-sum) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/jaygadoya/SQL50/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
