@@ -6,6 +6,7 @@ This repository contains all the questions which I have solved on LeetCode.
 ## Database
 |  |
 | ------- |
+| [0182-duplicate-emails](https://github.com/jaygadoya/SQL50/tree/master/0182-duplicate-emails) |
 | [0185-department-top-three-salaries](https://github.com/jaygadoya/SQL50/tree/master/0185-department-top-three-salaries) |
 | [0196-delete-duplicate-emails](https://github.com/jaygadoya/SQL50/tree/master/0196-delete-duplicate-emails) |
 | [0197-rising-temperature](https://github.com/jaygadoya/SQL50/tree/master/0197-rising-temperature) |
